@@ -6,6 +6,8 @@
 
 My notes. Plain markdown in `notes/`, kept in git. Git is the sync and the backup. Open `notes/` as an Obsidian vault if you want a UI.
 
+This repo has no RAG or search index. RAG lives in the separate `brain` repo, which indexes these notes (see Architecture).
+
 The public site (notes.jaybulb.com) was taken down 2026-08-30. There is no HTTP API.
 
 <img src="progress.svg" width="460">
