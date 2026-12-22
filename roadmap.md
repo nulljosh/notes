@@ -7,4 +7,4 @@ Done. 3 read-only tools: `search_notes`, `list_notes`, `read_note`. Search is sh
 See `docs/API.md` for the full tool table, linked from the README.
 
 ## Ingested 2026-12-22
-- [x] (Note "Notes") What is this repo? And RAG? (README answer: plain markdown notes in git, `master.md` is current state. RAG is the separate `brain` repo, which indexes these notes.) Question: keep both, or make the READMEs clearer?
+- [ ] (Note "Notes") What is this repo? And RAG? (README answer: plain markdown notes in git, `master.md` is current state. RAG is the separate `brain` repo, which indexes these notes.) Question: keep both, or make the READMEs clearer?
